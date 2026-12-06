@@ -4,7 +4,7 @@ A test build of WoofClock for Android. It is not the Play Store version.
 
 **[Download the APK](https://github.com/lupujo/woofclock-apk/raw/main/woofclock-debug.apk)**
 
-Built 2026-12-06 09:23 UTC, version 0.1.0, 19 MB, Android 8.0 or newer.
+Built 2026-12-06 11:37 UTC, version 0.1.0, 19 MB, Android 8.0 or newer.
 
 ## Install
 
@@ -13,8 +13,14 @@ Built 2026-12-06 09:23 UTC, version 0.1.0, 19 MB, Android 8.0 or newer.
    install apps: allow it, then tap **Install**.
 3. If Play Protect warns about an unknown developer, choose **Install anyway**.
 
+After signing in, open Settings → Test notification to check that alerts
+reach the phone and make a sound.
+
 A newer test build installs over this one. Uninstall the test build before
 installing WoofClock from the Play Store.
 
 SHA-256 of the file:
-`f4a94ae0ac661cf7a4ee7970cf8d55d624e15cebf1e4b76d68523985d8fa45e0`
+`1df694bbabf5ff4e394248cc57ee424a417561a4c2e5461b0a590780ecb1c47f`
+
+The built-in alert sound is made from recordings by Amada44 on Wikimedia
+Commons, licensed CC BY-SA 3.0, edited.
