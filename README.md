@@ -4,7 +4,7 @@ A test build of WoofClock for Android. It is not the Play Store version.
 
 **[Download the APK](https://github.com/lupujo/woofclock-apk/raw/main/woofclock-debug.apk)**
 
-Built 2026-12-07 09:01 UTC, version 0.1.0, 19 MB, Android 8.0 or newer.
+Built 2026-12-15 18:58 UTC, version 0.2.0, 19 MB, Android 8.0 or newer.
 
 ## Install
 
@@ -22,7 +22,7 @@ happy-notification switch): install this one over them. Uninstall the test build
 installing WoofClock from the Play Store.
 
 SHA-256 of the file:
-`5f23ae7b9bd7b227be19cdf0cf075c862b004775d8d1df5ad587d05623e7e53d`
+`3410bee0bb1a538c7c6e825d9a953bddc1406623537cc33aefca0f63db60cc30`
 
-The built-in sounds are made from recordings by Amada44 on Wikimedia
+The built-in alert sound is made from recordings by Amada44 on Wikimedia
 Commons, licensed CC BY-SA 3.0, edited.
